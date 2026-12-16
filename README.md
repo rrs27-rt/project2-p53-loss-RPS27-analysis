@@ -21,7 +21,7 @@ In pancreatic adenocarcinoma, there is no change in RPS27L expression between TP
 RPS27L expression in TP53 mutant/wild-type tumours was analysed across 12 different cancer types (BRCA, LUAD, COAD, STAD, LIHC, LGG, PRAD, GBM, LUSC, KICH, ESCA, PAAD). In 11 of the 12 cancer types, RPS27L expression had a significant downregulation with p53 loss (median log2TPM difference < 0, p < 0.05); results are consistent with RPS27L being a target of p53, with its expression decreasing with p53 loss. Only PAAD exhibited no detectable difference: this may be due to tissue-specific biology e.g. an oncogenic driver masking the effect of p53 loss.
 With 12 tests performed roughly one would be expected to be a false positive due to chance; 11 of 12 results being significant indicates that the observed result is not due to chance and is a real biological effect. <br>
 
-**Overall, the results suggest that RPS27L is a target of p53, as it tends to be downregulated with the loss of p53. The result in PAAD which exhibited no change is an outlier, and may be caused by tissue-specific biology.**
+**Overall, the results suggest that RPS27L is a target of p53, as it was downregulated with the loss of p53 in 11 of the 12 cancer types (median log2TPM difference < 0, p < 0.5); the result in PAAD which exhibited no change (median log2TPM difference = 0.024, p = 0.639) is an outlier, and may be caused by tissue-specific biology.**
 
 ## Data and Acknowledgements
 This is real, de-identified patient data. The barcodes are public pseudonyms, not names. Never try to work out who a patient is, and do not
